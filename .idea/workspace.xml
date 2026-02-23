@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3d0ff6b0-51d8-49d0-9243-df252b6c9ca6" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dockerfile" />
+      </list>
+    </option>
+  </component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="2crKxmAB4fZbfPu2s0qP8eJy30Q" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;HTTP Request.generated-requests | #1.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.All in PfefferminziaProdukte.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HausratProduktControllerIT.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HausratProduktControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HausratProduktServiceTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HausratProduktServiceTest.test_1.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HausratProduktServiceTest.test_12.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HausratProduktServiceTest.test_16.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HausratProduktServiceTest.test_6.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HausratProduktServiceTest.teste_getHausratProdukt.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HausratProduktServiceTest.testet.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.HausratProduktServiceTest.throw_error_if_qm_is_negative.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.VersicherungsnehmerControllerIT.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.VersicherungsnehmerControllerIT.get_zugeordneteProdukte.executor&quot;: &quot;Debug&quot;,
+    &quot;JUnit.java in PfefferminziaProdukte.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.PfefferminziaProdukte [clean,install].executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;Spring Boot.InsurancePricingApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.PfefferminziaProdukteApplication.executor&quot;: &quot;Run&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/benjaminmaiwald/Desktop/Probeaufgabe_Lösung_BenjaminMaiwald&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;h2&quot;,
+      &quot;postgresql&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/../Probeaufgabe_Lösung_BenjaminMaiwald" />
+      <recent name="$PROJECT_DIR$/../Probeaufgabe_Lösung_BenjaminMaiwald/src/main/resources/db/migration" />
+      <recent name="$PROJECT_DIR$/../Probeaufgabe_Lösung_BenjaminMaiwald/src/main/resources" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.InsurancePricingApplication">
+    <configuration name="HausratProduktControllerIT" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="PfefferminziaProdukte" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="de.benjaminmaiwald.insurancepricing.hausrat.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="de.benjaminmaiwald.insurancepricing.hausrat" />
+      <option name="MAIN_CLASS_NAME" value="de.benjaminmaiwald.insurancepricing.hausrat.HausratProduktControllerIT" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="HausratProduktServiceTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="PfefferminziaProdukte" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="de.benjaminmaiwald.insurancepricing.hausrat.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="de.benjaminmaiwald.pfefferminziaProdukte.HausratProdukt" />
+      <option name="MAIN_CLASS_NAME" value="de.benjaminmaiwald.insurancepricing.hausrat.HausratProduktServiceTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="VersicherungsnehmerControllerIT" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="PfefferminziaProdukte" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="de.benjaminmaiwald.insurancepricing.versicherungsnehmer.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="de.benjaminmaiwald.insurancepricing.versicherungsnehmer" />
+      <option name="MAIN_CLASS_NAME" value="de.benjaminmaiwald.insurancepricing.versicherungsnehmer.VersicherungsnehmerControllerIT" />
+      <option name="METHOD_NAME" value="" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="VersicherungsnehmerControllerIT.get_zugeordneteProdukte" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="PfefferminziaProdukte" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="de.benjaminmaiwald.insurancepricing.versicherungsnehmer.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="de.benjaminmaiwald.insurancepricing.versicherungsnehmer" />
+      <option name="MAIN_CLASS_NAME" value="de.benjaminmaiwald.insurancepricing.versicherungsnehmer.VersicherungsnehmerControllerIT" />
+      <option name="METHOD_NAME" value="get_zugeordneteProdukte" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="java in PfefferminziaProdukte" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="PfefferminziaProdukte" />
+      <option name="TEST_OBJECT" value="directory" />
+      <dir value="$PROJECT_DIR$/../Probeaufgabe_Lösung_BenjaminMaiwald/src/test/java" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="InsurancePricingApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="PfefferminziaProdukte" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="de.benjaminmaiwald.insurancepricing.InsurancePricingApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.java in PfefferminziaProdukte" />
+        <item itemvalue="JUnit.VersicherungsnehmerControllerIT" />
+        <item itemvalue="JUnit.HausratProduktServiceTest" />
+        <item itemvalue="JUnit.HausratProduktControllerIT" />
+        <item itemvalue="JUnit.VersicherungsnehmerControllerIT.get_zugeordneteProdukte" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-84258761d1cc-intellij.indexing.shared.core-IU-243.28141.18" />
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-IU-243.28141.18" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="StructureViewState">
+    <option name="selectedTab" value="Logical" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3d0ff6b0-51d8-49d0-9243-df252b6c9ca6" name="Changes" comment="" />
+      <created>1708864505290</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1708864505290</updated>
+      <workItem from="1708864506367" duration="48000" />
+      <workItem from="1708866095894" duration="202000" />
+      <workItem from="1708867309070" duration="955000" />
+      <workItem from="1709139354581" duration="292000" />
+      <workItem from="1709289096838" duration="2948000" />
+      <workItem from="1709540363416" duration="11682000" />
+      <workItem from="1709627158661" duration="5188000" />
+      <workItem from="1712825797236" duration="27000" />
+      <workItem from="1712825867383" duration="739000" />
+      <workItem from="1716889864591" duration="1302000" />
+      <workItem from="1718557143700" duration="3820000" />
+      <workItem from="1730453597899" duration="34000" />
+      <workItem from="1732614309539" duration="616000" />
+      <workItem from="1732702981757" duration="33000" />
+      <workItem from="1732703021746" duration="2414000" />
+      <workItem from="1751997947677" duration="920000" />
+      <workItem from="1771579713456" duration="1628000" />
+      <workItem from="1771582242890" duration="9299000" />
+      <workItem from="1771592335326" duration="2054000" />
+      <workItem from="1771594403713" duration="4856000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/de/benjaminmaiwald/pfefferminziaProdukte/HausratProdukt/HausratProduktControllerIT.java</url>
+          <line>41</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/de/benjaminmaiwald/pfefferminziaProdukte/HausratProdukt/HausratProduktControllerIT.java</url>
+          <line>56</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/../Probeaufgabe_Lösung_BenjaminMaiwald/src/test/java/de/benjaminmaiwald/insurancepricing/versicherungsnehmer/VersicherungsnehmerControllerIT.java</url>
+          <line>91</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/../Probeaufgabe_Lösung_BenjaminMaiwald/src/main/java/de/benjaminmaiwald/insurancepricing/produkte/hausrat/HausratProduktService.java</url>
+          <line>32</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
